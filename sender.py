@@ -36,5 +36,5 @@ sock.sendto(
     ("255.255.255.255", PORT)
 )
 
-print("Sent!")
+print("ZHAE27_File Sent")
 sock.close()
