@@ -43,4 +43,4 @@ EOF
 launchctl bootout "gui/$(id -u)" "$AGENT" 2>/dev/null || true
 launchctl bootstrap "gui/$(id -u)" "$AGENT"
 
-echo "Voice Broadcast installed and running!"
+echo "ZHAE27_File installed and running!"
