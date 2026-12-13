@@ -5,7 +5,7 @@ import argparse
 PORT = 45831
 
 parser = argparse.ArgumentParser()
-parser.add_argument("--voice", default="Alex")
+parser.add_argument("--voice", default="Zarvox")
 parser.add_argument("--text", default="")
 parser.add_argument("--repeat", type=int, default=0)
 parser.add_argument("--stop", action="store_true")
